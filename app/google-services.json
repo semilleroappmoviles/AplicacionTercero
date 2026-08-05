@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "500204145749",
+    "project_id": "integradorsaberes",
+    "storage_bucket": "integradorsaberes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500204145749:android:37b6929c5b4acc00f898dc",
+        "android_client_info": {
+          "package_name": "com.company.integradorSaberes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "500204145749-notae212lakn56op5mln75ddird75rla.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.company.integradorSaberes",
+            "certificate_hash": "39194f7675c98542d60f516a70a669bf5a045069"
+          }
+        },
+        {
+          "client_id": "500204145749-oasf0iqrvg1v2ijhdgetdjiuvi7975lt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpdWyHYOOTbbfcrlEWiJ59EB-4X5cn-YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "500204145749-oasf0iqrvg1v2ijhdgetdjiuvi7975lt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500204145749:android:2ff2723e52e325dbf898dc",
+        "android_client_info": {
+          "package_name": "com.example.aplicacioncitas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "500204145749-clcn3kpqmetbnnmgafvs1gn9tcirougg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aplicacioncitas",
+            "certificate_hash": "39194f7675c98542d60f516a70a669bf5a045069"
+          }
+        },
+        {
+          "client_id": "500204145749-oasf0iqrvg1v2ijhdgetdjiuvi7975lt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpdWyHYOOTbbfcrlEWiJ59EB-4X5cn-YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "500204145749-oasf0iqrvg1v2ijhdgetdjiuvi7975lt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
